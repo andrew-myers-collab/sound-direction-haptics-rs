@@ -4,6 +4,8 @@
 
 # sound-direction-haptics-rs
 
+[![ci](https://github.com/andrew-myers-collab/sound-direction-haptics-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/sound-direction-haptics-rs/actions/workflows/ci.yml)
+
 Rust port of the Python project `sound-direction-haptics`. Same rules, rule IDs, rounding, output
 fields and exit codes; the golden tests compare this port with output of the original.
 
