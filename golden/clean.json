@@ -1,0 +1,69 @@
+{
+ "files": [
+  {
+   "file": "two_sources.wav",
+   "events": [
+    {
+     "t_s": 0.48,
+     "sector": "LEFT",
+     "angle_deg": -45.01,
+     "conf": 0.997,
+     "code": null,
+     "frames": 21
+    },
+    {
+     "t_s": 1.984,
+     "sector": "RIGHT",
+     "angle_deg": 45.02,
+     "conf": 0.997,
+     "code": null,
+     "frames": 20
+    }
+   ],
+   "cues": [
+    {
+     "t_s": 0.528,
+     "sector": "LEFT",
+     "motor": "left",
+     "count": 3,
+     "on_ms": 120,
+     "off_ms": 120,
+     "duty": 1.0
+    },
+    {
+     "t_s": 2.032,
+     "sector": "RIGHT",
+     "motor": "right",
+     "count": 3,
+     "on_ms": 120,
+     "off_ms": 120,
+     "duty": 1.0
+    }
+   ]
+  },
+  {
+   "file": "burst_r30.wav",
+   "events": [
+    {
+     "t_s": 0.976,
+     "sector": "RIGHT",
+     "angle_deg": 30.0,
+     "conf": 0.999,
+     "code": null,
+     "frames": 21
+    }
+   ],
+   "cues": [
+    {
+     "t_s": 1.024,
+     "sector": "RIGHT",
+     "motor": "right",
+     "count": 3,
+     "on_ms": 120,
+     "off_ms": 120,
+     "duty": 1.0
+    }
+   ]
+  }
+ ]
+}

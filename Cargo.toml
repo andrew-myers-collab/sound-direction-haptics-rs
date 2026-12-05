@@ -1,0 +1,13 @@
+[package]
+name = "sound-direction-haptics-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Sound direction from two microphones (TDOA, GCC-PHAT) and left/right haptic cues. Rust port of sound-direction-haptics."
+publish = false
+
+[lib]
+name = "sounddir"
+path = "src/lib.rs"
+
+[dependencies]

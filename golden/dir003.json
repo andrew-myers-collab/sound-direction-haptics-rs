@@ -1,0 +1,17 @@
+{
+ "files": [
+  {
+   "file": "burst_r30.wav",
+   "events": [
+    {
+     "t_s": 0.976,
+     "sector": "UNKNOWN",
+     "angle_deg": null,
+     "conf": 0.893,
+     "code": "DIR003",
+     "frames": 21
+    }
+   ]
+  }
+ ]
+}

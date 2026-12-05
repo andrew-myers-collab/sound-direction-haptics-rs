@@ -1,0 +1,28 @@
+{
+ "files": [
+  {
+   "file": "r30_off.wav",
+   "events": [
+    {
+     "t_s": 0.976,
+     "sector": "RIGHT",
+     "angle_deg": 30.01,
+     "conf": 0.999,
+     "code": null,
+     "frames": 21
+    }
+   ],
+   "cues": [
+    {
+     "t_s": 1.024,
+     "sector": "RIGHT",
+     "motor": "right",
+     "count": 3,
+     "on_ms": 120,
+     "off_ms": 120,
+     "duty": 1.0
+    }
+   ]
+  }
+ ]
+}
